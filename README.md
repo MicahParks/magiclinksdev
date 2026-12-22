@@ -1,5 +1,15 @@
 # magiclinksdev
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** It will get no more releases, bug fixes, or security updates.
+> The last release is [v0.7.0](https://github.com/MicahParks/magiclinksdev/releases/tag/v0.7.0).
+>
+> Its successor is [EmailAuthn](https://emailauthn.com), a self-hosted identity provider with email codes, magic links,
+> passwords, passkeys, and social sign-in. It is source available and
+> [free for noncommercial and small business use](https://github.com/MicahParks/emailauthn#license).
+>
+> The code here stays available under the Apache License 2.0: you can keep running it, or fork it.
+
 The **magiclinksdev** project is an authentication service for magic link and One-Time Password (OTP) use cases. There
 is built-in email support through Amazon SES and SendGrid.
 
